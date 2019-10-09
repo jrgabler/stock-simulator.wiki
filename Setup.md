@@ -12,3 +12,5 @@ PostgreSQL 11.5
 
 Docker 19.03.2
 
+    docker-compose 3.3
+
